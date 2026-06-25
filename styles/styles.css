@@ -1,0 +1,66 @@
+*{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        header{
+            background-color: orange;
+            text-align: center;
+            font-family: 'Courier New', Courier, monospace;
+            width: 100%;
+            padding: 50px;
+            
+            
+        }
+        .hero{
+            /* margin-top: 30px; */
+            padding: 70px;
+            background-color: black;
+            color: brown;
+
+            
+        }
+        h2{
+            text-align: center;
+            display:block;
+
+        }
+
+        .products{
+            display: flex;
+            gap: 15px;
+            flex-wrap: wrap;
+            justify-content: center;
+            padding: 10px; 
+            
+            
+        }
+        .product{
+            background-color: blue;
+            width: 150px;
+            height: 200px;
+            text-align: center;
+            width: 150px;
+            padding: 10px;
+            transition: transform 0.3s ease;
+        }
+        .product:hover{
+            transform: translateY(-5px);
+        }
+        .product img{
+            width: 100%;
+            border-radius: 10%;
+        }
+        .product:nth-child(odd){
+            background: green;
+        }
+        .product:nth-child(even){
+            background: yellow;
+        }
+        footer{
+            background-color: peru;
+            text-align: center;
+            padding: 40px 0;
+            width: 100%;
+            
+        }
